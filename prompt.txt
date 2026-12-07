@@ -1,0 +1,1 @@
+Build a complete space exploration game for the make.fun bounty: pilot a survey ship with thrust-and-drift physics through a darkened reach of planets, anomalies and beacons, managing fuel and hull, scanning discoveries into a survey log, and relighting the First Beacon before the storm arrives.

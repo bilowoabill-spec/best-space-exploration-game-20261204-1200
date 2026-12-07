@@ -1,12 +1,13 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Lumen Drift — a cartographer's survey: a space exploration game for the make.fun bounty
+// "Make the best space exploration game". The game is this directory's game/ folder, plain static
+// files a desktop browser loads offline (game/index.html and its ES modules, no library and no
+// network request), and this program hands it in. You pilot the survey ship SV Vigil through the
+// darkened Hollow Reach with thrust-and-drift physics: 28 sites to find and scan (planets, gas
+// giants, fuel caches, derelicts, anomalies, way-beacons, the star Cinder), a fuel and hull
+// budget that makes every route a decision, a survey log that fills as you chart, and a storm
+// closing in. Survey eight sites to triangulate the First Beacon at the rim, then relight it.
+// It copies game/ and screenshots/ from beside this file to /output and writes
+// /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
